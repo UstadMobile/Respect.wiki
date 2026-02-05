@@ -35,7 +35,7 @@ Output:
 | Implementation of external comments | | 1 working day |
 | Live finalization call: if there are any issues with the prototype that make it unsuitable for release as ready for development: call where all blocker issues are resolved live on call | Product (Akshat), CEO (Mike), Test Engineer (Pooja) | 10:00 UAE time / 11:30 India time Second working day after external comments closed. |
 
-## Software development (two week sprint cycles)
+# Software development (two week sprint cycles)
 
 Every two weeks tasks will be selected for development from those that are in the backlog with the status/label ReadyForDevelopment.
 
