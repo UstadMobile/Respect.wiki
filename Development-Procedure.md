@@ -12,5 +12,9 @@ Output:
 | User story on Github in the format of “As a (user type) I want (feature) so that (benefit). | Anyone with a feature idea | Ongoing |
 | List of tasks that users must be able to accomplish (e.g. teacher or admin can enable shared school device mode, teacher or admin can disable school device mode, teacher or admin can see list of shared school devices) | Anyone with idea, reviewed by Mike and Akshat | Before prototype development |
 
+## Prototype development
+
+
+
 
 
