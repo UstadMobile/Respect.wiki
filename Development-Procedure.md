@@ -38,8 +38,8 @@ Output:
 | Internal comments | Mike, Test Engineer, Developer (optional) | 1-2 working days |
 | Prototype version 2 (external) Figma prototype as above with internal comments actioned | Designer | 1 working day |
 | Live finalization call: if there are any issues with the prototype that make it unsuitable for public comment release: call where all blocker issues are resolved live on call | Designer, Mike, Test Engineer | 10:00 UAE time / 11:30 India time Second working day after internal comments closed. |
-| External comments | Education lead (Chere), any others (open source) | 2 working days |
-| Implementation of external comments | | 1 working day |
+| External comments | Anyone (open source) : should include those with educational expertise | 2 working days |
+| Implementation of external comments | Designer | 1 working day |
 | Live finalization call: if there are any issues with the prototype that make it unsuitable for release as ready for development: call where all blocker issues are resolved live on call | Designer, CEO (Mike), Test Engineer | 10:00 UAE time / 11:30 India time Second working day after external comments closed. |
 
 # Software development (two week sprint cycles)
@@ -54,9 +54,9 @@ Prerequisites (criteria for task selection):
 | What | Who | Timeframe |
 | :--- | :--- | :--- |
 | Sprint kick-off call: reviewing previous sprint, assigning tasks to each developer, estimation (set dates on task card), prioritization | All | Sprint day 1 |
-| Task kickoff call/guidance | CEO (Mike), Designer, Test Engineer, assigned developer | Sprint day 1 |
+| Task kickoff call/guidance | CEO (Mike), Designer, Test Engineer, Developer | Sprint day 1 |
 | End to end automated (Maestro) test development based on prototype (included in development branch). Task labelled E2ETestReady on GitHub. | Test Engineer | As per story/estimate: should be within the first half of the time available for the software development itself. |
-| Software developed as per coding guidelines to pass end-to-end automated test. | Assigned developer | As per estimate |
+| Software developed as per coding guidelines to pass end-to-end automated test. | Developer | As per estimate |
 | Code review | Mike | Within 1-2 working days of software passing end-to-end test. |
 | Merge to main branch | Mike | Upon completion of review and implementation of comments/tidyup as required. |
 | Publish to Google Play | Mike | Monthly |
