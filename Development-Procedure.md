@@ -5,7 +5,7 @@ Prerequisites
 * None
 
 Output:
-* Task card that is essentially a scope of work for the feature on Github. Task labelled ReadyForPrototype on Github.
+* Task card that is essentially a scope of work for the feature on Github. Task labelled **ReadyForPrototype** on Github.
 
 | What | Who | Timeframe |
 |---|---|---|
