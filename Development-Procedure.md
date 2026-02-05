@@ -1,7 +1,7 @@
 Roles:
 * Designer: responsible to create prototype as per [Design Guidelines](https://github.com/UstadMobile/Respect/blob/main/DESIGN_GUIDELINES.md)
 * Test Engineer: responsible to create end-to-end tests
-* Developer: responsible to create a branch with code that implements the task as per the prototype
+* Developer: responsible to create a branch with code that implements the task as per the prototype according to [Coding Guidelines](https://github.com/UstadMobile/Respect/blob/main/CODING_GUIDELINES.md)
 * Mike: responsible to oversee process, set code guidelines/requirements overall and for tasks, conduct final code review.
 
 
