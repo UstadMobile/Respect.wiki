@@ -14,6 +14,14 @@ Output:
 
 ## Prototype development
 
+Prerequisites
+* Task card with user story and list of tasks users must be able to accomplish 
+
+Output
+* Clickable (Figma) prototype with unambiguous screen designs for all screens that are going to be newly added or modified for this task. Task labelled **ReadyForDevelopment** on Github
+
+
+
 
 
 
