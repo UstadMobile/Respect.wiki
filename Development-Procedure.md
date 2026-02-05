@@ -1,3 +1,10 @@
+Roles:
+* Designer: responsible to create prototype as per [Design Guidelines](https://github.com/UstadMobile/Respect/blob/main/DESIGN_GUIDELINES.md)
+* Test Engineer: responsible to create end-to-end tests
+* Developer: responsible to create a branch with code that implements the task as per the prototype
+* Mike: responsible to oversee process, set code guidelines/requirements overall and for tasks, conduct final code review.
+
+
 # Triage
 
 ## Scope of work development
@@ -13,7 +20,7 @@ Output:
 | What | Who | Timeframe |
 | :--- | :--- | :--- |
 | User story on Github in the format of “As a (user type) I want (feature) so that (benefit). | Anyone with a feature idea. | Ongoing |
-| List of tasks that users must be able to accomplish (e.g. teacher or admin can enable shared school device mode, teacher or admin can disable school device mode, teacher or admin can see list of shared school devices) | Anyone with idea, reviewed by Mike and Akshat | Before prototype development |
+| List of tasks that users must be able to accomplish (e.g. teacher or admin can enable shared school device mode, teacher or admin can disable school device mode, teacher or admin can see list of shared school devices) | Anyone with idea, reviewed by Mike and Designer | Before prototype development |
 
 ## Prototype (design) development
 
@@ -27,13 +34,13 @@ Output:
 
 | What | Who | Timeframe |
 | :--- | :--- | :--- |
-| Prototype version 1 (internal) : Figma prototype as above: for internal review | Product (Akshat) | 1-3 working days |
-| Internal comments | CEO (Mike), test engineer, developers (optional) | 1-2 working days |
-| Prototype version 2 (external) Figma prototype as above with internal comments actioned | Product (Akshat) | 1 working day |
-| Live finalization call: if there are any issues with the prototype that make it unsuitable for public comment release: call where all blocker issues are resolved live on call | Product (Akshat), CEO (Mike), Test Engineer (Pooja) | 10:00 UAE time / 11:30 India time Second working day after internal comments closed. |
+| Prototype version 1 (internal) : Figma prototype as above: for internal review | Designer | 1-3 working days |
+| Internal comments | Mike, Test Engineer, Developer (optional) | 1-2 working days |
+| Prototype version 2 (external) Figma prototype as above with internal comments actioned | Designer | 1 working day |
+| Live finalization call: if there are any issues with the prototype that make it unsuitable for public comment release: call where all blocker issues are resolved live on call | Designer, Mike, Test Engineer | 10:00 UAE time / 11:30 India time Second working day after internal comments closed. |
 | External comments | Education lead (Chere), any others (open source) | 2 working days |
 | Implementation of external comments | | 1 working day |
-| Live finalization call: if there are any issues with the prototype that make it unsuitable for release as ready for development: call where all blocker issues are resolved live on call | Product (Akshat), CEO (Mike), Test Engineer (Pooja) | 10:00 UAE time / 11:30 India time Second working day after external comments closed. |
+| Live finalization call: if there are any issues with the prototype that make it unsuitable for release as ready for development: call where all blocker issues are resolved live on call | Designer, CEO (Mike), Test Engineer | 10:00 UAE time / 11:30 India time Second working day after external comments closed. |
 
 # Software development (two week sprint cycles)
 
@@ -47,8 +54,8 @@ Prerequisites (criteria for task selection):
 | What | Who | Timeframe |
 | :--- | :--- | :--- |
 | Sprint kick-off call: reviewing previous sprint, assigning tasks to each developer, estimation (set dates on task card), prioritization | All | Sprint day 1 |
-| Task kickoff call/guidance | CEO (Mike), Product (Akshat), Test Engineer (Pooja), assigned developer | Sprint day 1 |
-| End to end automated (Maestro) test development based on prototype (included in development branch). Task labelled E2ETestReady on GitHub. | Test Engineer (Pooja) | As per story/estimate: should be within the first half of the time available for the software development itself. |
+| Task kickoff call/guidance | CEO (Mike), Designer, Test Engineer, assigned developer | Sprint day 1 |
+| End to end automated (Maestro) test development based on prototype (included in development branch). Task labelled E2ETestReady on GitHub. | Test Engineer | As per story/estimate: should be within the first half of the time available for the software development itself. |
 | Software developed as per coding guidelines to pass end-to-end automated test. | Assigned developer | As per estimate |
 | Code review | Mike | Within 1-2 working days of software passing end-to-end test. |
 | Merge to main branch | Mike | Upon completion of review and implementation of comments/tidyup as required. |
