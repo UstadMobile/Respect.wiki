@@ -60,3 +60,5 @@ Prerequisites (criteria for task selection):
 | Code review | Mike | Within 1-2 working days of software passing end-to-end test. |
 | Merge to main branch | Mike | Upon completion of review and implementation of comments/tidyup as required. |
 | Publish to Google Play | Mike | Monthly |
+
+Once a task has been labeled _ReadyForDevelopment_ and assigned the prototype should not be change unless something unforeseen makes that essential and unavoidable (in which case a comment must be made on the task card about what was changed and why). Making a new small task is preferred to modifying the existing task card after development has started.
