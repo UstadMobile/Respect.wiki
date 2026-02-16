@@ -1,4 +1,4 @@
-# GreenCard
+# GreenTag
 
 Good things such as:
 
@@ -7,7 +7,7 @@ e.g.
 * Code that follows patterns and can be re-used for future tasks
 * Designs that elegantly reduce the number of clicks/taps/steps
 
-# YellowCard
+# YellowTag
 
 Non-critical problems that should be minimized
 
@@ -18,7 +18,7 @@ e.g.
 * Designs that deviate slightly from Material design (e.g. dialog with wrong button style)
 
 
-# RedCard
+# RedTag
 
 Major problem: the task is not ready for the next phase, and that should have been known.
 
