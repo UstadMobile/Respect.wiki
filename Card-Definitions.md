@@ -2,6 +2,8 @@
 
 Good things such as:
 
+e.g.
+
 * Code that follows patterns and can be re-used for future tasks
 * Designs that elegantly reduce the number of clicks/taps/steps
 
