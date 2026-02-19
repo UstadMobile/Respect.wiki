@@ -42,6 +42,8 @@ Output:
 | Implementation of external comments | Designer | 1 working day |
 | Live finalization call: if there are any issues with the prototype that make it unsuitable for release as ready for development: call where all blocker issues are resolved live on call | Designer, CEO (Mike), Test Engineer | 10:00 UAE time / 11:30 India time Second working day after external comments closed. |
 
+* When designer is requesting comments on a design and when reviewers have completed a review they must add a comment to the Github task card for the record.
+
 # Software development (two week sprint cycles)
 
 Every two weeks tasks will be selected for development from those that are in the backlog with the status/label ReadyForDevelopment.
