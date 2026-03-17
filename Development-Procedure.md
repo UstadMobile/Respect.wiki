@@ -34,9 +34,9 @@ Output:
 
 | What | Who | Timeframe |
 | :--- | :--- | :--- |
-| Prototype version 1 (internal) : Figma prototype as above: ready for development as per [Design Guidelines](https://github.com/UstadMobile/Respect/blob/main/DESIGN_GUIDELINES.md). Can include getting comments from within/outside the team, sharing draft ideas/concepts, teachers/educators/parents, focus group as needed as determined by the designer | Designer | 1-5 working days |
+| Prototype version 1: Figma prototype as above: ready for development as per [Design Guidelines](https://github.com/UstadMobile/Respect/blob/main/DESIGN_GUIDELINES.md). Can include getting comments from within/outside the team, sharing draft ideas/concepts, teachers/educators/parents, focus group as needed as determined by the designer | Designer | 1-5 working days |
 | Comments | Mike, Test Engineer, Developer (optional) | 1-3 working days |
-| Prototype version 2 (external) Figma prototype as above with comments actioned as required | Designer | 1-2 working days |
+| Prototype version 2: Figma prototype as above with comments actioned as required | Designer | 1-2 working days |
 | Live finalization call: if there are any issues with the prototype that make it unsuitable for development as per [Design Guidelines](https://github.com/UstadMobile/Respect/blob/main/DESIGN_GUIDELINES.md): call where all blocker issues are resolved live on call | Designer, Mike, Test Engineer | 10:00 UAE time / 11:30 India time working day after internal comments time is closed. |
 | Live finalization call: if there are any issues with the prototype that make it unsuitable for release as ready for development: call where all blocker issues are resolved live on call | Designer, CEO (Mike), Test Engineer | 10:00 UAE time / 11:30 India time Second working day after external comments closed. |
 
