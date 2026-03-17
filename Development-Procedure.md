@@ -62,5 +62,6 @@ Prerequisites (criteria for task selection):
 | Publish to Google Play | Mike | Monthly |
 
 * When the developer believes their task is done: they must request a pull request review on Github from the senior developer who will review the code. The reviewer must use Github's pull request review to either request changes or approve.
+* Before the start of each iteration (sprint) there should be at least 1-2 tasks ready per developer. 
 
 Once a task has been labeled _ReadyForDevelopment_ and assigned the prototype should not be change unless something unforeseen makes that essential and unavoidable (in which case a comment must be made on the task card about what was changed and why). Making a new small task is preferred to modifying the existing task card after development has started.
