@@ -34,15 +34,13 @@ Output:
 
 | What | Who | Timeframe |
 | :--- | :--- | :--- |
-| Prototype version 1 (internal) : Figma prototype as above: for internal review | Designer | 1-3 working days |
-| Internal comments | Mike, Test Engineer, Developer (optional) | 1-2 working days |
-| Prototype version 2 (external) Figma prototype as above with internal comments actioned | Designer | 1 working day |
-| Live finalization call: if there are any issues with the prototype that make it unsuitable for public comment release: call where all blocker issues are resolved live on call | Designer, Mike, Test Engineer | 10:00 UAE time / 11:30 India time Second working day after internal comments closed. |
-| External comments | Anyone (open source) : should include those with educational expertise | 2 working days |
-| Implementation of external comments | Designer | 1 working day |
+| Prototype version 1 (internal) : Figma prototype as above: ready for development as per [Design Guidelines](https://github.com/UstadMobile/Respect/blob/main/DESIGN_GUIDELINES.md). Can include getting comments from within/outside the team, sharing draft ideas/concepts, teachers/educators/parents, focus group as needed as determined by the designer | Designer | 1-5 working days |
+| Comments | Mike, Test Engineer, Developer (optional) | 1-3 working days |
+| Prototype version 2 (external) Figma prototype as above with comments actioned as required | Designer | 1-2 working days |
+| Live finalization call: if there are any issues with the prototype that make it unsuitable for development as per [Design Guidelines](https://github.com/UstadMobile/Respect/blob/main/DESIGN_GUIDELINES.md): call where all blocker issues are resolved live on call | Designer, Mike, Test Engineer | 10:00 UAE time / 11:30 India time working day after internal comments time is closed. |
 | Live finalization call: if there are any issues with the prototype that make it unsuitable for release as ready for development: call where all blocker issues are resolved live on call | Designer, CEO (Mike), Test Engineer | 10:00 UAE time / 11:30 India time Second working day after external comments closed. |
 
-* When designer is requesting comments on a design and when reviewers have completed a review they must add a comment to the Github task card for the record.
+* When designer is requesting comments on a design and when reviewers have completed a review they must add a comment to the Github task card for the record. When comments are open add Github label _OpenForComment_.
 
 # Software development (two week sprint cycles)
 
