@@ -7,4 +7,5 @@ xAPI statements 101:
 [https://xapi.com/statements-101/](https://xapi.com/statements-101/)
 
 Example statements for learning events:
+
 [https://xapi.com/scorm-to-experience-api-xapi-cookbook/](https://xapi.com/scorm-to-experience-api-xapi-cookbook/)
