@@ -1,6 +1,7 @@
 Minimal example of sending a completion statement from HTML/Javascript using xAPI.js using launch parameters:
 
-[https://github.com/UstadMobile/Respect/tree/main/respect-server/src/main/resources/http/respect-ds/case_valid/examples/assignable-unit-1](https://github.com/UstadMobile/Respect/tree/main/respect-server/src/main/resources/http/respect-ds/case_valid/examples/assignable-unit-1)
+[HTML source](https://github.com/UstadMobile/Respect/tree/main/respect-server/src/main/resources/http/respect-ds/case_valid/examples/assignable-unit-1) | 
+[Javascript source](https://github.com/UstadMobile/Respect/blob/main/respect-server/src/main/resources/http/respect-ds/case_valid/js/xapi_assignable_unit.js)
 
 xAPI statements 101:
 
