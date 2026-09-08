@@ -23,7 +23,7 @@ ii) Can the default lesson catalogs be browsed (if provided/applicable)?
 
 i) Does the app provide xAPI usage data indicating lesson completion? Test by creating an assignment with _at least three_ learning units (e.g. lessons) selected at random. Open the assignment as a student and complete each unit, then check that the completion of each unit is shown as expected.
 
-# 3: Offline support
+# 4: Offline support
 
 i) Does the app support learning units (eg lessons) being used offline. Select _at least three_ learning units at random. 
 
