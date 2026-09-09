@@ -5,6 +5,8 @@ This is the review procedure for app developers requesting inclusion in the defa
 * If an app supports supports native Android and web technology (HTML/JS) usage: then test both with and without the native app installed. Learning units (e.g. lessons) should open in the native app when the native app is installed.
 * If an app supports only supports native Android (e.g. app installation is required): test as below with the app installed. Test once without the app is installed to confirm that users who don't have the app installed are directed to an app store. 
 
+Testing must always use the latest Respect APK from [GitHub releases](https://github.com/UstadMobile/Respect/releases).
+
 # 1. Contents:
 
 i) Is app primarily for educational purposes or have significant educational use?
