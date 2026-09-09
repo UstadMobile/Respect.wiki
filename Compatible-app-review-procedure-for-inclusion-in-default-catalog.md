@@ -15,8 +15,8 @@ Testing must always use the latest Respect APK from [GitHub releases](https://gi
 | 1b: App has sufficient content available without requiring payments from the user to be useful | (Yes/No) | - | -
 | **Compatibility**
 | 2a: App be successfully added using the launchable app manifest URL provided by the developer  | (Pass/Fail) | - | -
-| 2b: Default catalog (if provided) can be browsed and learning units open as expected  | - | (Pass/Fail) | (Pass/Fail)
-| 2c: Learning units open without additional login credentials required  | - | (Pass/Fail) | (Pass/Fail)
+| 2b: Default catalog (if provided) can be browsed  | - | (Pass/Fail) | (Pass/Fail)
+| 2c: Learning units in default catalog open as expected without additional login credentials required | - | (Pass/Fail) | (Pass/Fail/Not Supported)
 | 2d: If native app is required but not installed, user is taken to app store | - | - | (Pass/Fail)
 | **xAPI usage data**
 | 3a: Completing learning units sends xAPI usage data to the launcher app  | - | (Pass/Fail) | (Pass/Fail)
