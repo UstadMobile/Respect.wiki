@@ -7,31 +7,26 @@ This is the review procedure for app developers requesting inclusion in the defa
 
 Testing must always use the latest Respect APK from [GitHub releases](https://github.com/UstadMobile/Respect/releases).
 
-# 1. Contents:
+| Test    | General | With native Android app installed | Without native Android app installed
+| -------- | ------- |   -------------------------------- | --------------------- |
+| **Content**
+| 1a: App is primarily for educational purposes/has significant educational yes  | (Yes/No) | - | -
+| 1b: Contents adhere to [Google Play families policy](https://support.google.com/googleplay/android-developer/answer/9893335?hl=en&ref_topic=9877766&sjid=1485289409302658763-EU) | (Yes/No) | - | -
+| 1b: App has sufficient content available without requiring payments from the user to be useful | (Yes/No) | - | -
+| **Compatibility**
+| 2a: App be successfully added using the launchable app manifest URL provided by the developer  | (Pass/Fail) | - | -
+| 2b: Default catalog (if provided) can be browsed  | (Pass/Fail) | - | -
+| 2c: Learning units open in native app if installed/available | - | (Pass/Fail) | -
+| 2d: Learning units open without additional login credentials required  | - | (Pass/Fail) | (Pass/Fail)
+| 2e: If native app is required but not installed, user is taken to app store | - | - | (Pass/Fail)
+| **xAPI usage data**
+| 3a: Completing learning units sends xAPI usage data to the launcher app  | - | (Pass/Fail) | (Pass/Fail)
+| **Offline support** 
+| 4a: Learning units work offline | - | (Pass/Fail) | (Pass/Fail)
 
-i) Is app primarily for educational purposes or have significant educational use?
-
-ii) Does app and contents adhere to the [Google Play families policy](https://support.google.com/googleplay/android-developer/answer/9893335?hl=en&ref_topic=9877766&sjid=1485289409302658763-EU) (all relevant sections). In particular is the content suitable for children of the intended age range as per Google Play families policy? This applies to all apps to be included in the default catalog, including those that are not distributed through Google Play and those that only use HTML/JS versions.
-
-iii) Does the app have sufficient content available without requiring payments from the user to be useful? Apps may still have premium content that requires payment provided that there is sufficient content available that the app is still useful even when users do not pay. 
-
-# 2: Compatibility
-
-i) Can the app be successfully added using the launchable app manifest URL provided by the developer?
-
-ii) Can the default lesson catalogs be browsed (if provided/applicable)?
-
-# 3: xAPI usage data
-
-i) Does the app provide xAPI usage data indicating lesson completion? Test by creating an assignment with _at least three_ learning units (e.g. lessons) selected at random. Open the assignment as a student and complete each unit, then check that the completion of each unit is shown as expected.
-
-# 4: Offline support
-
-i) Does the app support learning units (eg lessons) being used offline. Select _at least three_ learning units at random. 
-
-ii) Clear the Respect app storage (either by going to apps, selecting the Respect app, and clearing all storage, not just the cache or running the `adb shell pm clear world.respect.app` command).
-
-iii) When online go to each learning unit, click the download button, and wait for the download to complete. Put the device in airplane mode (offline). Then complete the learning unit.
-
+Notes:
+* 3a: Test by creating an assignment with _at least three_ learning units (e.g. lessons) selected at random. Open the assignment as a student and complete each unit, then check that the completion of each unit is shown as expected.
+* 4a: Test at least three learning units selected at random. Before each test (e.g. before starting test with native app installed, and before test without native app installed) ensure the Respect launcher app is _fully cleared_ (uninstalled/reinstall, using app settings, go to Respect app, then clear all storage, or command line `adb shell pm clear world.respect.app`) <br/> <br/>
+When online go to each learning unit, click the download button, and wait for the download to complete. Put the device in airplane mode (offline). Then test completing the learning unit offline.
 
 
