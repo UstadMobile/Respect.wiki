@@ -15,7 +15,7 @@ Testing must always use the latest Respect APK from [GitHub releases](https://gi
 | 1b: App has sufficient content available without requiring payments from the user to be useful | (Yes/No) | - | -
 | **Compatibility**
 | 2a: App be successfully added using the launchable app manifest URL provided by the developer  | (Pass/Fail) | - | -
-| 2b: Default catalog (if provided) can be browsed  | (Pass/Fail) | - | -
+| 2b: Default catalog (if provided) can be browsed and learning units open as expected  | (Pass/Fail) | - | -
 | 2c: Learning units open in native app if installed/available | - | (Pass/Fail) | -
 | 2d: Learning units open without additional login credentials required  | - | (Pass/Fail) | (Pass/Fail)
 | 2e: If native app is required but not installed, user is taken to app store | - | - | (Pass/Fail)
@@ -25,6 +25,7 @@ Testing must always use the latest Respect APK from [GitHub releases](https://gi
 | 4a: Learning units work offline | - | (Pass/Fail) | (Pass/Fail)
 
 Notes:
+* 2b: Test by opening at least three learning units selected at random
 * 3a: Test by creating an assignment with _at least three_ learning units (e.g. lessons) selected at random. Open the assignment as a student and complete each unit, then check that the completion of each unit is shown as expected.
 * 4a: Test at least three learning units selected at random. Before each test (e.g. before starting test with native app installed, and before test without native app installed) ensure the Respect launcher app is _fully cleared_ (uninstalled/reinstall, using app settings, go to Respect app, then clear all storage, or command line `adb shell pm clear world.respect.app`) <br/> <br/>
 When online go to each learning unit, click the download button, and wait for the download to complete. Put the device in airplane mode (offline). Then test completing the learning unit offline.
